@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  /* Core Surfaces & Ink */
+  --background: #ffffff;
+  --surface: #f8fafc;
+  --surface-elevated: #ffffff;
+  --foreground: #0f172a;
+  --muted-foreground: #475569;
+  --border: #e2e8f0;
+
+  /* Nursio Green (Primary Brand) */
+  --nursio-green-50: #ecfdf5;
+  --nursio-green-100: #d1fae5;
+  --nursio-green-500: #10b981;
+  --nursio-green-600: #059669;
+  --nursio-green-700: #047857;
+  --nursio-green-800: #065f46;
+  --nursio-green-900: #064e3b;
+  --nursio-teal-800: #115e59;
+  --nursio-teal-900: #0f3d3e;
+
+  /* Soft Sky Blue (Secondary Healthcare Accent) */
+  --sky-soft-50: #f0f9ff;
+  --sky-soft-100: #e0f2fe;
+  --sky-soft-400: #38bdf8;
+  --sky-soft-500: #0ea5e9;
+  --sky-soft-600: #0284c7;
+
+  /* Radii & Elevation */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --shadow-soft: 0 10px 30px -12px rgba(15, 23, 42, 0.08);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+
+  --color-nursio-50: var(--nursio-green-50);
+  --color-nursio-100: var(--nursio-green-100);
+  --color-nursio-500: var(--nursio-green-500);
+  --color-nursio-600: var(--nursio-green-600);
+  --color-nursio-700: var(--nursio-green-700);
+  --color-nursio-800: var(--nursio-green-800);
+  --color-nursio-900: var(--nursio-green-900);
+  --color-nursio-teal-800: var(--nursio-teal-800);
+  --color-nursio-teal-900: var(--nursio-teal-900);
+
+  --color-sky-50: var(--sky-soft-50);
+  --color-sky-100: var(--sky-soft-100);
+  --color-sky-400: var(--sky-soft-400);
+  --color-sky-500: var(--sky-soft-500);
+  --color-sky-600: var(--sky-soft-600);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 7.5rem;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
